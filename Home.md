@@ -1,3 +1,10 @@
 Welcome to the KreatureKombat wiki!  
-Priority list:  
-1. Work in Progress  
+To Do:  
+1. A lot   
+  
+In Progress:  
+1. PHP stuff  
+  
+Done:  
+1. Git Hub Repo
+2. Credits page  
